@@ -1,0 +1,6 @@
+(Moving to NGC fnctionality)
+o<_tedsplaying> sub
+G90
+G53 G0 X10 Y10
+o<_tedsplaying> return [1] ; return success
+o<_tedsplaying> endsub

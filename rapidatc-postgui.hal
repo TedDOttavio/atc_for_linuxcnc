@@ -1,0 +1,17 @@
+
+#net dust-cover motion.digital-out-00 => arduino8266.dust-cover-out
+#net ir-sensor arduino8266IR.ir-sensor-in => motion.digital-in-00
+
+#shows up in the hal monitor... not in the software
+net ir-sensor => rapid_atc.ir_enabled
+net ir-sensor motion.digital-in-00 <= hal_gpio.GPIO13-in
+
+#this activates the tool touch probe on DB25-board pin11
+net probe-in => motion.probe-input
+net probe-in <= hal_gpio.GPIO8-in-not
+#in hal as  net probe-in motion.probe-input <= hal_gpio.GPIO8-in-not
+
+loadrt conv_float_s32 names=atc_pocket_conv
+addf atc_pocket_conv servo-thread
+net atc-current-pocket-float motion.analog-out-00 => atc_pocket_conv.in
+net atc-current-pocket-s32 atc_pocket_conv.out => rapid_atc.current_tool_pocket

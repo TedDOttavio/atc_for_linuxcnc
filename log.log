@@ -1,0 +1,28 @@
+2025-09-21 12:08:45,360 - QTvcp.QTVCP.LIB.AUDIO_PLAYER - WARNING - audio alerts - Is python3-gst1.0 installed?
+2025-09-21 12:08:47,190 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - INIT qtvcp handler
+2025-09-21 12:08:47,191 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - pocket_offset = 45
+2025-09-21 12:08:47,192 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - first_pocket_x = 171.9
+2025-09-21 12:08:47,192 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - first_pocket_y = 166.3
+2025-09-21 12:08:47,192 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - z_engage = -85
+2025-09-21 12:08:47,192 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - z_engage_drop_offset = 0
+2025-09-21 12:08:47,192 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - z_ir_engage = -83
+2025-09-21 12:08:47,193 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - z_safe_clearance = -30
+2025-09-21 12:08:47,193 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - cover_hal_dpin = 2
+2025-09-21 12:08:47,193 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - ir_state = 0
+2025-09-21 12:08:47,193 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - x_manual_change_pos = 0
+2025-09-21 12:08:47,193 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - y_manual_change_pos = 0
+2025-09-21 12:08:47,193 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - num_pockets = 6
+2025-09-21 12:08:47,194 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - align_axis = X
+2025-09-21 12:08:47,194 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - pickup_rate = 1800
+2025-09-21 12:08:47,194 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - drop_rate = 1800
+2025-09-21 12:08:47,194 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - spindle_speed_pickup = 1500
+2025-09-21 12:08:47,194 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - spindle_speed_drop = 1500
+2025-09-21 12:08:47,194 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - ir_enabled = True
+2025-09-21 12:08:47,195 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - cover_enabled = False
+2025-09-21 12:08:47,202 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - probe_ht = 0.0
+2025-09-21 12:08:47,202 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - block_ht = 0.0
+2025-09-21 12:08:47,235 - QTvcp.QTVCP.WIDGETS.DIALOG_WIDGET - WARNING - Detected hal_manualtoolchange component already loaded
+   Qtvcp recommends to allow use of it's own component by not loading the original. 
+   Qtvcp Integrated toolchange dialog will not show until then
+2025-09-21 12:11:09,436 - QTvcp.QTVCP.WIDGETS.GCODE_EDITOR - ERROR - load_text(): [Errno 2] No such file or directory: ''
+2025-09-21 12:11:38,732 - QTvcp.RAPIDCHANGE_HANDLER - DEBUG - Calling cleanup for shutdown..

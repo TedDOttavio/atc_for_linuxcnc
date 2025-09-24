@@ -1,0 +1,24 @@
+# Halshow settings
+# This file is generated automatically.
+wm geometry . 974x475+138+75
+placeFrames 0.3
+set ::ratio 0.3
+set ::old_w_leftf 160
+set ::watchlist {
+    sig+min-home-xyz
+    sig+all-limit
+    sig+estop-ext
+    pin+qtdragon.led-probe
+    pin+hal_gpio.GPIO13-in
+    pin+rapid_atc.ir_enabled
+    pin+rapid_atc.ir_state
+    pin+hal_gpio.GPIO8-in-not
+    pin+motion.probe-input
+}
+set ::workmode watchhal
+set ::watchInterval 100
+set ::col1_width 100
+set ::ffmts 
+set ::ifmts 
+set ::alwaysOnTop 0
+set ::autoSaveWatchlist 1
